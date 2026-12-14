@@ -10,7 +10,7 @@ from pathlib import Path
 
 HOLIDAY_NAME = "National Unfinished Text Day"
 CELEBRATION = (
-    "send that draft rotting in your notes since March today, "
+    "send that draft moldering in your notes since March today, "
     "typos and all."
 )
 ENTRY_LINE = f"{HOLIDAY_NAME}: {CELEBRATION}"
